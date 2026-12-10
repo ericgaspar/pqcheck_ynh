@@ -4,8 +4,8 @@ packaging_format = 2
 
 id = "pqcheck"
 name = "pqcheck"
-description.en = "Explain in *a few (10~15) words* the purpose of the app or what it actually does (it is meant to give a rough idea to users browsing a catalog of 100+ apps)"
-description.fr = "Expliquez en *quelques* (10~15) mots l'utilité de l'app ou ce qu'elle fait (l'objectif est de donner une idée grossière pour des utilisateurs qui naviguent dans un catalogue de 100+ apps)"
+description.en = "Check SSH and HTTPS services for post-quantum key exchange"
+description.fr = "Vérifier la prise en charge de l'échange de clés post-quantique par les services SSH et HTTPS"
 
 version = "0.3.6~ynh1"
 
@@ -14,7 +14,6 @@ maintainers = ["eric_G"]
 [upstream]
 license = "MIT"
 website = "https://serversatho.me/"
-demo = "https://demo.example.com"
 code = "https://github.com/serversathome/pqcheck"
 
 [integration]
@@ -51,7 +50,7 @@ ram.runtime = "50M"
     arm64.sha256 = "cf1c823cd857f24578650a9cf57350a3dc6c74cbe393a5b94bbcc779401258b7"
     armhf.url = "https://github.com/serversathome/pqcheck/releases/download/v0.3.6/pqcheck_0.3.6_linux_armv7.tar.gz"
     armhf.sha256 = "d774904c3dad1d9a316bbbe79e0a5c9408aea5091e251eccfae2641cf71a76e3"
-    
+
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "pqcheck_\\d+(\\.\\d+)+_linux_amd64\\.tar\\.gz"
     autoupdate.asset.arm64 = "pqcheck_\\d+(\\.\\d+)+_linux_arm64\\.tar\\.gz"
