@@ -1,1 +1,1 @@
-Ceci est une fausse description des fonctionalités de l'app
+Votre laboratoire personnel est-il déjà « post-quantique » ? pqcheck vérifie vos serveurs SSH et vos services TLS (interfaces web, proxys inversés, applications auto-hébergées, appareils de votre réseau maillé Tailscale ou NetBird) et vous indique s'ils utilisent un échange de clés post-quantique. Vous pouvez l'utiliser depuis une page web dans votre navigateur ou depuis la ligne de commande.
