@@ -45,10 +45,17 @@ ram.runtime = "50M"
     [resources.sources.main]
     in_subdir = false
     extract = true
-    url = "https://github.com/serversathome/pqcheck/releases/download/v0.3.6/pqcheck_0.3.6_linux_amd64.tar.gz"
-    sha256 = "fe704b3dd62631c0a738ccc2a36df233426b82f556cb3e32089e483c3693015c"
-
-    # autoupdate.strategy = "latest_github_tag"
+    amd64.url = "https://github.com/serversathome/pqcheck/releases/download/v0.3.6/pqcheck_0.3.6_linux_amd64.tar.gz"
+    amd64.sha256 = "fe704b3dd62631c0a738ccc2a36df233426b82f556cb3e32089e483c3693015c"
+    arm64.url = "https://github.com/serversathome/pqcheck/releases/download/v0.3.6/pqcheck_0.3.6_linux_arm64.tar.gz"
+    arm64.sha256 = "cf1c823cd857f24578650a9cf57350a3dc6c74cbe393a5b94bbcc779401258b7"
+    armhf.url = "https://github.com/serversathome/pqcheck/releases/download/v0.3.6/pqcheck_0.3.6_linux_armv7.tar.gz"
+    armhf.sha256 = "d774904c3dad1d9a316bbbe79e0a5c9408aea5091e251eccfae2641cf71a76e3"
+    
+    autoupdate.strategy = "latest_github_release"
+    autoupdate.asset.amd64 = "pqcheck_\\d+(\\.\\d+)+_linux_amd64\\.tar\\.gz"
+    autoupdate.asset.arm64 = "pqcheck_\\d+(\\.\\d+)+_linux_arm64\\.tar\\.gz"
+    autoupdate.asset.armhf = "pqcheck_\\d+(\\.\\d+)+_linux_armv7\\.tar\\.gz"
 
     [resources.system_user]
 
