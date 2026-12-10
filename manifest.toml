@@ -43,6 +43,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
+    in_subdir = false
+    extract = true
     url = "https://github.com/serversathome/pqcheck/releases/download/v0.3.6/pqcheck_0.3.6_linux_amd64.tar.gz"
     sha256 = "fe704b3dd62631c0a738ccc2a36df233426b82f556cb3e32089e483c3693015c"
 
