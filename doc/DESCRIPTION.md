@@ -1,1 +1,1 @@
-This is a dummy description of this app features
+Is your homelab post-quantum yet? pqcheck checks your SSH servers and TLS services (web UIs, reverse proxies, self-hosted apps, devices on your Tailscale or NetBird mesh) and tells you whether they use post-quantum key exchange. Use it from a web page in your browser, or from the command line.
