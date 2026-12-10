@@ -21,7 +21,7 @@ chmod +x "$install_dir/pqcheck"
 #=================================================
 #ynh_script_progression "Adding $app's configuration files..."
 
-#ynh_config_add --template="some_config_file" --destination="$install_dir/some_config_file"
+#ynh_config_add --template="targets.example.txt" --destination="$install_dir/targets.txt"
 
 #=================================================
 # SYSTEM CONFIGURATION
